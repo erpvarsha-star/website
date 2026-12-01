@@ -1,5 +1,7 @@
 # Pending — failed twice or blocked, do not retry without the listed unblock
 
+> **NOTE (1 Dec 2026):** `AuditFixPlan_27NOV2026_2242.md` is awaiting owner GO and must NOT be approved as written (7 items conflict with finished work; D2 halves the 48 h RFQ promise). See `handover/auditfixplan-vetting.md`.
+
 ## OPEN at end of 26 Nov session 3
 | # | Item | Owner | Next step |
 |---|---|---|---|

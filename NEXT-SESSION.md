@@ -32,6 +32,8 @@
 - New posts may serve body client-side only at first (curl shows shell; headless browser shows all). Don't mistake that for a failed publish.
 
 ## START HERE (27 Nov 2026, after the final wave)
+> **1 Dec 2026:** `AuditFixPlan_27NOV2026_2242.md` is awaiting owner GO and must NOT be approved as written. Vetting verdict and the 7 items to strike: `handover/auditfixplan-vetting.md`.
+
 1. **Done and live (Firecrawl verified):** award captions on /copy-of-articles (Bronze 2018, Gold 2015), "Verified" dropped from the /automotive-steering-powertrain H1, multi-H1 fixed on /rubber-bonded-components (7 -> 1) and /forging-presses-hammers (4 -> 1), repeated paragraph/block/table removed on /forged-components-ev and /about-1-1. See website.md HANDOVER.
 2. **Claude next:** reviewer re-verifies the five pages above; P22 redirect/merge job (spec in pending.md; /copy-of-awards is NOT a duplicate; merge content before any redirect); P24 "VFL" company-name text rules; KPI re-check 10 Dec.
 3. **Editor-only for Yash:** P23 /forging repeater duplicate bullets, P26 empty headings left after de-duplication, plus the older P19/P20/P9/P13/P10 list.

@@ -82,6 +82,8 @@
 >
 > - **City rename (26 Nov):** "Chhatrapati Sambhajinagar (Aurangabad)" is live on visible text across all 55 pages, the footer and the blogs (`AURANGABAD-RENAME-PLAN.md`). Open: P14 (renamed SEO tags saved but not rendering), P11 (legacy FAQ edits, Yash), P13 (off-site, Yash).
 >
+> **NEW 27 Nov 2026: Ahrefs audit (32 issues, 17 new) + prompt scan (9/10 at 0%, ISO prompt 14%).** Full plan in `AuditFixPlan_27NOV2026_2242.md` (32/32 rows, 10/10 prompts, root causes + permanent guardrails). **PLAN ONLY: awaiting Yash's approval/GO; SEO writes frozen until the manifest + lint exist.**
+>
 > **Open, in order** (details in `pending.md` and `PHASE4-PLAN.md`)
 > 1. **Yash, 5 minutes (P4b):** FAQ app → edit "What forging processes does Varsha Forgings offer?" → "Varsha Forgings provides hot closed-die forging solutions supported by its press and hammer systems." → Save.
 > 2. **Yash: run Sited.** Everything API-fixable is live and verified; the only expected residue is the Maharashtra FAQ sentence until P4b is done.
@@ -636,3 +638,12 @@ Both are visible body text (Editor-only), not reachable by any API channel — s
 - **Items 5-6:** pending.md P22 spec (with canonical/H1/word-count evidence for 9 URLs), P23-P26.
 - **Owner decisions needed:** none blocking. Optional: reword "Verified Shop-Floor Equipment" (H2 on /forging-presses-hammers, P26); decide fate of noindex pages in the sitemap (P25).
 - **Follow-up (same day):** orphan headings blanked via W6 `blank` op ('Quality Systems & EV Validation' on /forged-components-ev, 'Engine & Powertrain Components' on /about-1-1; headings that still have a table below were kept); 'Verified Shop-Floor Equipment' -> 'Shop-Floor Equipment'. Verified in rawHtml; DOM h1 = 1 on all three pages; Publish green.
+
+### 2026-11-27 — Ahrefs audit + AI prompt scan reviewed
+- Inputs: Ahrefs Site Audit 27 Nov (vs 20 Nov): 32 issue types, 17 new; errors = 4 orphan pages, 2 noindex pages in sitemap, 1 3XX in sitemap. Prompt scan 27 Nov: 9/10 prompts 0%, "certified forging manufacturer ISO approved" 14% (first movement off the 0% baseline).
+- Wrote `AuditFixPlan_27NOV2026_2242.md`: per-row coverage matrix with hypotheses, fixes, gates and recurrence guards; 8 root causes; guardrails G1–G8 (SEO manifest, CI lint, post-publish site-health crawl, Definition of Done, exceptions register, reconciliation); stability item S1 (legacy FAQ widget API ends 31 Dec 2026); decisions D1–D6. No site changes made. Status: awaiting owner approval.
+
+### 2026-12-01 — PR #2 merge conflict resolved (executor)
+- Merged `origin/ccr-6409486e-3vy613` into `ccr-51b903c0-afn311` (plain merge, no rebase, no force-push). Base had 2 new commits since merge-base 04b1ce4: d520e5c (AuditFixPlan_27NOV2026_2242.md + 6-line website.md entry) and PR #3 merge eb9794c.
+- Only conflict: `website.md` log tail (both sides appended). Kept both: our 26 Nov continuity entry, then the base's 27 Nov Ahrefs audit entry. No other file conflicted; CLAUDE.md RULE 0, NEXT-SESSION.md RULE 0 block, INTERNATIONAL-PLAN.md, directory-entity-cleanup-DRAFT.md and handover/decision-status-audit-review.md verified present.
+- Other remote branches seen (not merged here): main, ccr-9150608e-4u9zne (27 Nov session-close handoff, /commercial-vehicle F4 publish reverted, P27/P28), ccr-c971d942-ddgrhw (PR #3, already in base), ccr-1e875ebc-2tltlt (26 Nov logs). Their pending.md/NEXT-SESSION.md changes are NOT in this branch; reconcile P27/P28 numbering when those branches are merged.

@@ -2,8 +2,20 @@
 
 > **NOTE (1 Dec 2026):** `AuditFixPlan_27NOV2026_2242.md` is awaiting owner GO and must NOT be approved as written (7 items conflict with finished work; D2 halves the 48 h RFQ promise). See `handover/auditfixplan-vetting.md`.
 
-## OPEN 27 Nov 2026, step A live verification (session-close note 27 Nov: step A credential wave IS live-verified, a0c2ccf; P27 Firecrawl timeout note below is a tooling limit only, not a failed gate. Numbering: the P27 in the table further down is the /commercial-vehicle follow-up, superseded)
-- P27 update 27 Nov step B2: /product scrapes at maxAge 0 succeeded 9 of 9 this step; / and /company-profile not retried. P27 update 27 Nov step B: /forging and /product scrapes (maxAge 0, 1-1.5 s wait) succeeded 8/8 in about 10 s each; the 60s timeouts seen on `/` and `/company-profile` have not been retried since. Original note: live Firecrawl check of `/` and `/company-profile` JSON-LD (step A) timed out at 60s on 4 attempts (rawHtml, query format, waitFor 6000 and 3000). Wix API read-back is equal to payload and publish returned 200. Unblock: reviewer retries Firecrawl later (or ssr-check) and confirms 7 credentials on `/` and Person memberOf on `/company-profile`; revert via the 27 Nov A10 payloads (schema-payloads/plew4.json) on any regression.
+## ID renumbering record (6 Dec 2026, executor)
+Canonical numbering is origin/main P1-P28. Verified item by item against the canonical branch before any move: the branch-only "P" ids the brief proposed to move (P19, P10, P7, P11, P12, P14, P23) are the SAME items under the SAME ids on main, and main has already closed or decided all but P19. Moving them to P29-P35 would have created duplicate ids for closed items, so they were NOT renumbered. The only true collision was the "P27" Firecrawl timeout note.
+
+| Old id (branch) | Item | Status on canonical branch | New id |
+|---|---|---|---|
+| P27 (9150608e, Firecrawl timeout) | Firecrawl 60s timeouts on `/` and `/company-profile` (tooling limit, not a task) | not a pending item | moved to `NEXT-SESSION.md` note "Firecrawl timeout (formerly pending P27)"; P27 now means only the /commercial-vehicle follow-up (superseded by P28) |
+| P19 /product button labels | 6 typos remain | OPEN, parked for Editor | stays P19 |
+| P10 CSP header | Enterprise upgrade | DROPPED by owner 27 Nov | stays P10 (closed, do not re-raise) |
+| P7 /product body | keep as is | DECIDED 26 Nov (keep) | stays P7 (closed) |
+| P11 bare Aurangabad FAQ | fixed via API | CLOSED 26 Nov | stays P11 (closed) |
+| P12 titles over 65 | fixed via Velo override | CLOSED 26 Nov | stays P12 (closed) |
+| P14 SEO tags not rendering | Velo SEO override | CLOSED 26 Nov | stays P14 (closed) |
+| P23 /forging repeater | itemBlank op | CLOSED 27 Nov | stays P23 (closed) |
+Open on canonical (P1-P28): P9, P13, P19, P20, P22, P24, P25 (decided: lift noindex after content), P26 (parked), P28 (blocker). No P29+ items exist, because no branch-only item is still open on main.
 
 ## OPEN at end of 26 Nov session 3
 | # | Item | Owner | Next step |

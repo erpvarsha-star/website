@@ -1,4 +1,14 @@
-# Brief for the next session (rewritten 27 Nov 2026, session close)
+# Brief for the next session (START HERE block rewritten 6 Dec 2026; body below dates from 27 Nov 2026)
+
+## START HERE (6 Dec 2026)
+RULE 0 still applies (Opus dispatches, agents return 15 lines or fewer, executor logs and pushes).
+1. **Branch state:** work is on `ccr-51b903c0-afn311`, which now contains `ccr-9150608e-4u9zne` and `ccr-1e875ebc-2tltlt`. This repo has no trunk; do not treat `main` as one. Do not merge any PR without the owner.
+2. **Owner decision waiting:** `AuditFixPlan_06DEC2026_REVISED.md` is READY FOR OWNER GO (not executed). It replaces the 27 Nov plan, which must not be approved. Decisions left for Yash: D1, D3-D6 (D2 is fixed at 48 hours for a single drawing or part).
+3. **Facts approved 27 Nov, now usable:** CQI-9 held (no dates or revision numbers); ARAI line "all safety-critical parts used in our assemblies have been ARAI certified" (no part names); solar = 150 kW Pune rooftop AND 5 MW solar-park plant owned outright. `INTERNATIONAL-PLAN.md` rows A21-A23 carry them. Park name, location, "metered" and generation figures stay unpublished.
+4. **LESSON:** a rejection (INTERNATIONAL-PLAN section 2, any lint banned-term list) is only valid against the FACTS.md version it was checked against. Re-check against FACTS.md whenever the owner answers a question.
+5. **pending.md ids:** canonical numbering is main P1-P28; see the renumbering record at the top of pending.md. No P29+ items exist.
+6. **Firecrawl timeout note (formerly a pending P27):** Firecrawl times out at its 60 s limit on `/` and `/company-profile`; light pages scrape in about 10 s. Not a failed gate. Workaround: maxAge of a few hours, confirming the cache postdates the write. 27 Nov B/B2 later runs: /forging and /product scraped 17 of 17 at maxAge 0.
+7. **Then:** the owner worklist and Claude work queue below (still current), KPI re-check 10 Dec and 24 Dec.
 
 ## RULE 0 first
 Opus dispatches and decides; it does not read the repo, scrape, grep, verify or relay. Bulk reading goes to the `reviewer` (Haiku); edits, Wix writes, logs, commits and pushes go to the `executor` (Sonnet). Agents return verdicts of 15 lines or fewer and write detail to files. Full text: top of `CLAUDE.md`.
@@ -28,7 +38,7 @@ Still unanswered by the owner (block publishing): Pune rooftop kW figure (FACTS 
 5. **KPI search re-check 10 Dec and 24 Dec** (queries in PHASE4-PLAN.md).
 6. E1/E2 (/transmission-and-driveline, /electric-mobility) must respect P28 (no single-element long body). F3 stays unpublishable until the owner supplies real cases. Media dropdown mismatch (Awards -> /copy-of-articles holds awards content; Moments -> /copy-of-awards) and unidentified Wix item `nvtlm` (no title, no sitemap slug): investigate, low priority.
 
-## START HERE (27 Nov 2026, after the final wave) [SUPERSEDED by 6 Dec 2026 block above]
+## START HERE (27 Nov 2026, after the final wave) [SUPERSEDED by the 6 Dec 2026 START HERE at the top]
 > **1 Dec 2026:** `AuditFixPlan_27NOV2026_2242.md` is awaiting owner GO and must NOT be approved as written. Vetting verdict and the 7 items to strike: `handover/auditfixplan-vetting.md`.
 
 1. **Done and live (Firecrawl verified):** award captions on /copy-of-articles (Bronze 2018, Gold 2015), "Verified" dropped from the /automotive-steering-powertrain H1, multi-H1 fixed on /rubber-bonded-components (7 -> 1) and /forging-presses-hammers (4 -> 1), repeated paragraph/block/table removed on /forged-components-ev and /about-1-1. See website.md HANDOVER.

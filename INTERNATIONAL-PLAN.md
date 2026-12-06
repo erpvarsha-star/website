@@ -13,18 +13,20 @@ The audit's architecture, off-site entity and conversion findings are valuable a
 
 ## 2. Fact conflicts: REJECTED
 
+> **WARNING (6 Dec 2026):** these rejections were correct at the time they were made, but **a rejection is only as good as the FACTS.md it was checked against.** R4 (CQI-9), R5 (ARAI) and R10 (5 MW solar) were rejected against a pre-27-Nov FACTS.md and were wrong once the owner answered on 27 Nov 2026; they are now ACCEPTED rows A21-A23 in section 3. **Re-check every row of this section against FACTS.md whenever the owner answers a question.** All other rows stand.
+
 | # | Audit claim | What FACTS.md says | Source tag | Why rejected |
 |---|---|---|---|---|
 | R1 | Weight envelope 0.5-50 kg | 1-25 kg | [Y] 22 Nov | Owner-confirmed range; 0.5-50 kg is on the correction queue as wrong text |
 | R2 | 60+ CNC turning centers, 17 VMCs, 2 HMCs, 5 gear hobbers, broaching as in-house | No machine counts, ever. Broaching is a vendor process; capacity is split between in-house and a vendor base | DO NOT PUBLISH [Y] 22 Nov | Owner decision: describe capability, not numbers |
 | R3 | Machining tolerance +/-0.01 mm | Forging +/-0.5 mm, machining +/-0.02 mm | [Y] 22 Nov | +/-0.01 mm is on the correction queue |
-| R4 | CQI-9 heat-treatment compliance | **SUPERSEDED 27 Nov 2026:** owner confirms CQI-9 HELD; publish as held with no dates or revision numbers [Y] | [Y] | Was rejected as unconfirmed; now owner-confirmed. Not a conflict any more |
-| R5 | ARAI-certified sealed ball joints | **SUPERSEDED 27 Nov 2026 in part:** ARAI claim approved as "all safety-critical parts used in our assemblies have been ARAI certified", WITHOUT part names [Y] | [Y] | The general claim is now published-eligible; the specific "sealed ball joints" wording stays rejected because it names a part |
+| R4 | *(moved to ACCEPTED, see A21-A23)* | R4 moved to ACCEPTED — owner answered 27 Nov 2026; the original rejection was made against a pre-answer FACTS.md. | [Y] 27 Nov 2026 | Not a conflict |
+| R5 | *(moved to ACCEPTED, see A21-A23)* | R5 moved to ACCEPTED — owner answered 27 Nov 2026; the original rejection was made against a pre-answer FACTS.md. | [Y] 27 Nov 2026 | Not a conflict |
 | R6 | PED 2014/68/EU and AD 2000-Merkblatt W0 | **CLOSED 27 Nov 2026: NOT APPLICABLE, Varsha is automotive only [Y].** ASME flange ratings remain on the not-confirmed list | [Y] | Closed question; never raise again |
 | R7 | EN / UIC / AAR railway standards | "Not held, never claim." Railway claim is RDSO only | [Y] | Direct conflict |
 | R8 | 100% UT coverage | Only 100% MPI on safety-critical parts is confirmed; UT is a test method used, not a 100% claim | [Y] | "100% UT" is on the correction queue |
 | R9 | 32 MT axle loads, 30+ year life | Unconfirmed, remove | [Y] | On the correction queue and in the Processes "Not confirmed" list |
-| R10 | 5 MW metered solar | **SUPERSEDED 27 Nov 2026:** Varsha owns a 5 MW plant in a solar park outright (own asset), plus rooftop solar at Pune (150 kW as FACTS records) [Y] | [Y] | No longer a conflict. "Metered" and any generation figures remain unpublished until the owner supplies them |
+| R10 | *(moved to ACCEPTED, see A21-A23)* | R10 moved to ACCEPTED — owner answered 27 Nov 2026; the original rejection was made against a pre-answer FACTS.md. | [Y] 27 Nov 2026 | Not a conflict |
 | R11 | Publish the CIN / MCA record | CIN is never published anywhere | DO NOT PUBLISH [Y] 22 Nov | Owner decision. MCA data also gave the wrong founding year (see R12) |
 | R12 | Founding year 1988 (from MCA) | 1989, Aurangabad | [P][Y] | "Founding year 1988" is on DO NOT PUBLISH |
 | R13 | 91% schedule compliance | Not in FACTS | none | Unsourced metric |
@@ -63,6 +65,9 @@ Channels: Velo corrections layer (`src/public` rules) | Velo w6content | seo-ove
 | A18 | Placeholder Facebook/Instagram links (point to Wix's own accounts) | Already owner-decided: remove. Open as P9 | Editor-Yash (Social Bar is outside Velo reach) | Yash | P1 |
 | A19 | Heading hierarchy and nav-vs-footer label conflicts (remaining cases) | Consistency | Velo w6content; labels Editor-Yash | Claude | P3 |
 | A20 | Hold hreflang until genuinely translated pages exist | Correct advice. ES and DE blog posts exist but are single posts, not mirrored page sets | none now | Claude (revisit at day 90) | Hold |
+| A21 | **CQI-9 heat-treatment system assessment: HELD** (was R4) | Owner answer 27 Nov 2026 [Y], verbatim: "HELD. Publish as held, without any dates or revision numbers." Owner explicitly declined to supply dates or revision numbers | Publish as "CQI-9 held" only. NO dates, revision numbers, issuing or assessing body. Already in hasCredential on `/` (A10) | Claude (copy and schema) | P2 |
+| A22 | **ARAI certification** (was R5) | Owner answer 27 Nov 2026 [Y]: claimable; certification may be published WITHOUT specific part names. Owner-approved line, used exactly: "all safety-critical parts used in our assemblies have been ARAI certified." | NO part names anywhere, including "sealed ball joints" (still DO NOT PUBLISH). Do not widen or narrow the line | Claude (copy and schema) | P2 |
+| A23 | **Solar: both plants** (was R10) | Owner answer 27 Nov 2026 [Y], verbatim: "Both exist. (a) Rooftop solar at the Pune plant; the figure stays 150 kW as FACTS recorded it. (b) A 5 MW solar plant in a solar park, owned outright by Varsha Forgings (its own asset)." | State both: 150 kW rooftop at Pune AND 5 MW solar park plant owned outright ("owned", not "captive"). Park name, location, "metered", generation and consumption-share figures stay unpublished until supplied | Claude (copy), ESG page F1 | P2 |
 
 ---
 

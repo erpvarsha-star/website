@@ -1,3 +1,5 @@
+> **Note added 6 Dec 2026:** this vetting was produced 1 Dec 2026 against a pre-27-Nov FACTS.md. The solar, CQI-9 and ARAI positions in it are SUPERSEDED by the owner's 27 Nov 2026 answers (FACTS.md, "Owner answers 27 Nov 2026"): CQI-9 held (no dates), ARAI claimable (no part names), solar = 150 kW Pune rooftop AND 5 MW owned solar-park plant. Nothing else in this file is changed.
+
 # Vetting of AuditFixPlan_27NOV2026_2242.md
 
 Performed 1 Dec 2026 by a Haiku reviewer, against FACTS.md and INTERNATIONAL-PLAN.md. Plan file: `AuditFixPlan_27NOV2026_2242.md` (302 lines, branch ccr-6409486e-3vy613), status AWAITING OWNER GO. Persisted here so no future session re-derives the verdict and no one approves the plan blind.

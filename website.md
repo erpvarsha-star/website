@@ -1,5 +1,11 @@
 # Varsha Forgings — GEO/AI-Visibility Fix Log
 
+> ## HANDOVER: 6 Dec 2026 (executor: llms.txt + homepage schema verified, release.yml report, typo/CTA diagnosis; READ THIS FIRST)
+> - **/llms.txt (Wix API GET promote-seo-robots-server/v2/llms, manuallyEdited true): already carries CQI-9 held (no dates), the ARAI approved line and both solar facts (150 kW Pune rooftop; 5 MW owned solar-park plant, no park name or figures). No DO NOT PUBLISH breach found, so NO PUT was made.
+> - **Homepage (plew4) stored tags (GET item-seo-tags/STATIC_PAGE/plew4):** JSON-LD hasCredential = 7 (IATF 16949, ISO 9001:2015, ISO 45001:2018, ISO 14001:2015, CQI-9, ARAI, RDSO). No write needed.
+> - **release.yml is already on main** (publish.yml deleted). Report: scratchpad release-yml-report.md. Recommendation: keep as-is; small hardening follow-ups (single ~15-URL verify batch per release, no reconcile.js, inconclusive verdict leaves release live).
+> - **Typo/CTA fix diagnosis (one attempt):** the "Industrial  Applicatin" tile is `comp-m1bxqk2n__item-m1bxs5fb`, an item of a STATIC REPEATER (same limit as P19/P23/P24), so the top-level `$w('StylableButton')` loop can never reach it. Hero CTA is top-level `comp-mu593lhd` with a data-anchor link; cause unproven. Proven channel to fix both: Custom Embed layer DOM rule (or Editor). Not yet done.
+
 > ## HANDOVER: 6 Dec 2026 BRANCH CONSOLIDATION + INTERNATIONAL-PLAN CORRECTION (READ THIS FIRST; adds to the 27 Nov blocks below)
 > - **Branch:** `ccr-9150608e-4u9zne` (most complete docs branch, includes the owner's 27 Nov answers) and `ccr-1e875ebc-2tltlt` (Phase 4 sprint drafts) MERGED into `ccr-51b903c0-afn311` (merge commits, no rebase, no force-push). Docs repo only; no Wix API calls, no VflWebsite push.
 > - **INTERNATIONAL-PLAN R4 (CQI-9), R5 (ARAI), R10 (5 MW solar) were CORRECTED** after the owner's 27 Nov answers: moved from section 2 (REJECTED) to section 3 (ACCEPTED) as rows A21, A22, A23, with the verbatim answers and publishing limits. They had been rejected against a pre-27-Nov FACTS.md. **Lesson: a rejection is only valid against the FACTS.md version it was checked against; re-check section 2 whenever the owner answers a question.**
@@ -800,3 +806,10 @@ Edited content-drafts/F2-steel-equivalency-matrix-DRAFT.md only. Fixes: 16MnCr5 
 - handover/auditfixplan-vetting.md: dated header note only (pre-27-Nov FACTS.md; solar/CQI-9/ARAI superseded).
 - pending.md: renumbering record added. Verified on the canonical branch that P19, P10, P7, P11, P12, P14, P23 already carry those ids on main (P19 open/parked; P10 dropped; P7 decided; P11, P12, P14, P23 closed), so the brief's P29-P35 mapping was NOT applied (it would have duplicated ids for closed items). The Firecrawl "P27" timeout note moved out of pending.md to NEXT-SESSION.md.
 - `AuditFixPlan_06DEC2026_REVISED.md` created from the 27 Nov plan per the vetting. READY FOR OWNER GO.
+
+## 6 Dec 2026: llms.txt / homepage schema verification, release.yml report, typo/CTA diagnosis
+- /llms.txt read via Wix API: CQI-9 (held, undated), ARAI line and both solar facts already present; 0 DNP breaches; no PUT. Homepage plew4 stored JSON-LD: 7 hasCredential entries incl. CQI-9 and ARAI; no write.
+- release.yml (already on main, publish.yml gone) reviewed in full; report written to the session scratchpad (release-yml-report.md). Keep as-is, hardening follow-ups listed there. No adoption decision taken.
+- Typo/hero-CTA fix ineffective because: typo tile is a static-repeater item (`__item-` id) unreachable by `$w` type selectors; hero CTA `comp-mu593lhd` is top-level with an anchor link, cause unproven. Firecrawl rawHtml (maxAge 0, waitFor 8000, ?nc=061226d) evidence. Suggested route: embed-layer DOM rule or Editor.
+- Also this session: branch reconciliation, live audit and publish completions (CQI-9/ARAI W6 content ops a84f251, export-hub 9add27e) were run by the orchestrator and other agents; see their entries.
+

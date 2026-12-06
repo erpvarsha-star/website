@@ -1,5 +1,10 @@
 # Brief for the next session (START HERE block rewritten 6 Dec 2026; body below dates from 27 Nov 2026)
 
+## START HERE (6 Dec 2026, executor update)
+1. llms.txt and homepage hasCredential are verified complete (CQI-9, ARAI, solar); nothing to write.
+2. Typo "Industrial Applicatin" (static-repeater tile) and hero CTA href (comp-mu593lhd) are still live-wrong: next step is a Custom Embed corrections-layer DOM rule (or an Editor edit by Yash), NOT more `$w('StylableButton')` code.
+3. release.yml is live on main; owner may review the report (scratchpad release-yml-report.md) and decide on hardening.
+
 ## START HERE (6 Dec 2026)
 RULE 0 still applies (Opus dispatches, agents return 15 lines or fewer, executor logs and pushes).
 1. **Branch state:** work is on `ccr-51b903c0-afn311`, which now contains `ccr-9150608e-4u9zne` and `ccr-1e875ebc-2tltlt`. This repo has no trunk; do not treat `main` as one. Do not merge any PR without the owner.

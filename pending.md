@@ -1,5 +1,9 @@
 # Pending — failed twice or blocked, do not retry without the listed unblock
 
+## OPEN 6 Dec 2026: typo + hero-CTA fix needs a different channel (diagnosed)
+- Root cause: tile `comp-m1bxqk2n__item-m1bxs5fb` is a static-repeater item; `$w` type selectors and onItemReady do not reach it (P19/P23/P24 limit). Hero CTA `comp-mu593lhd` is top-level with a data-anchor link; Velo path not working, cause unproven. Unblock: embed-layer `attr`/text DOM rules (GET embed, PATCH with revision, publish) or Yash Editor edit; then verify live via Firecrawl rawHtml for aria-label "Industrial Application" and the CTA href /request-for-quote. The earlier 3 Dec pending row's "StylableButton is not a valid selector" hypothesis is superseded by this finding.
+
+
 > **NOTE (1 Dec 2026):** `AuditFixPlan_27NOV2026_2242.md` is awaiting owner GO and must NOT be approved as written (7 items conflict with finished work; D2 halves the 48 h RFQ promise). See `handover/auditfixplan-vetting.md`.
 
 ## ID renumbering record (6 Dec 2026, executor)

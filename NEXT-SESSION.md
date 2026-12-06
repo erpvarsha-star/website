@@ -1,5 +1,14 @@
 # Brief for the next session (START HERE block rewritten 6 Dec 2026; body below dates from 27 Nov 2026)
 
+## START HERE (6 Dec 2026, session close)
+1. `ccr-51b903c0-afn311` and `main` are in sync at latest. `release.yml` is the active deploy workflow (`paths-ignore: docs/**`).
+2. CQI-9, ARAI and solar facts are live on /certifications, /llms.txt, /forging-manufacturer-india; /heat-treatment-metallurgy pending Firecrawl verify after the release run.
+3. Homepage hasCredential stored (7 entries); rendering pending next publish (P30).
+4. Typo/CTA: static repeater limit; needs an embed-layer DOM rule or Editor edit (P29).
+5. RDSO reword done (company-level on /forging-manufacturer-india embed).
+6. `AuditFixPlan_06DEC2026_REVISED.md` still awaiting owner GO.
+7. Owner worklist unchanged: indianforging.org backlink, Justdial/Kompass, decommission mail, Editor visit, case studies.
+
 ## START HERE (6 Dec 2026, executor update)
 1. llms.txt and homepage hasCredential are verified complete (CQI-9, ARAI, solar); nothing to write.
 2. Typo "Industrial Applicatin" (static-repeater tile) and hero CTA href (comp-mu593lhd) are still live-wrong: next step is a Custom Embed corrections-layer DOM rule (or an Editor edit by Yash), NOT more `$w('StylableButton')` code.

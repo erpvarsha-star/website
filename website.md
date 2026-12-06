@@ -1,5 +1,14 @@
 # Varsha Forgings — GEO/AI-Visibility Fix Log
 
+> ## HANDOVER: 6 Dec 2026 (session close: branches reconciled, live audit, find-text fix, RDSO reworded to company-level; READ THIS FIRST)
+> - **Branches:** work reconciled into `ccr-51b903c0-afn311`, then merged to `main`; branch and main synced after this commit. `release.yml` is the active deploy workflow in VflWebsite (this repo is the planning mirror).
+> - **Live audit (Firecrawl):** /certifications PASS, /llms.txt PASS, /forging-manufacturer-india PASS (CQI-9, ARAI line, solar facts present). /heat-treatment-metallurgy had a SILENT find-text mismatch in `w6ops-claims` (`nwsbm`); fixed in 453cbc0, re-verification pending the release run.
+> - **Homepage schema:** 7 `hasCredential` entries are STORED (plew4) but not yet in live HTML; renders on the next publish (this push touches `src/`, so release.yml runs).
+> - **release.yml report:** adopt as-is; hardening (single ~15-URL verify batch per release etc.) logged as follow-ups only.
+> - **Typo/CTA:** "Industrial Applicatin" tile and hero CTA href sit in a static repeater (same limit as P19/P23/P24); needs an embed-layer DOM rule or a Yash Editor edit. Logged as P29.
+> - **RDSO reword:** `src/backend/embeds/forging-manufacturer-india__1.js` "Railways: RDSO-Approved Bogie Linkages, Traction Rods" changed to "Railways: Bogie Linkages, Traction Rods (RDSO-Approved Supplier)" (FACTS.md records RDSO as company-level only). `npm test` passes.
+> - **Commits:** 453cbc0 (find-text fix); session-close commit "RDSO reword (company-level), session docs update, pending items P29-P30". `AuditFixPlan_06DEC2026_REVISED.md` still awaits owner GO.
+
 > ## HANDOVER: 6 Dec 2026 (executor: llms.txt + homepage schema verified, release.yml report, typo/CTA diagnosis; READ THIS FIRST)
 > - **/llms.txt (Wix API GET promote-seo-robots-server/v2/llms, manuallyEdited true): already carries CQI-9 held (no dates), the ARAI approved line and both solar facts (150 kW Pune rooftop; 5 MW owned solar-park plant, no park name or figures). No DO NOT PUBLISH breach found, so NO PUT was made.
 > - **Homepage (plew4) stored tags (GET item-seo-tags/STATIC_PAGE/plew4):** JSON-LD hasCredential = 7 (IATF 16949, ISO 9001:2015, ISO 45001:2018, ISO 14001:2015, CQI-9, ARAI, RDSO). No write needed.
@@ -813,3 +822,12 @@ Edited content-drafts/F2-steel-equivalency-matrix-DRAFT.md only. Fixes: 16MnCr5 
 - Typo/hero-CTA fix ineffective because: typo tile is a static-repeater item (`__item-` id) unreachable by `$w` type selectors; hero CTA `comp-mu593lhd` is top-level with an anchor link, cause unproven. Firecrawl rawHtml (maxAge 0, waitFor 8000, ?nc=061226d) evidence. Suggested route: embed-layer DOM rule or Editor.
 - Also this session: branch reconciliation, live audit and publish completions (CQI-9/ARAI W6 content ops a84f251, export-hub 9add27e) were run by the orchestrator and other agents; see their entries.
 
+
+## 6 Dec 2026 session log (executor)
+- Branch reconciliation: work -> `ccr-51b903c0-afn311` -> `main`; both in sync at session close.
+- Live audit (Firecrawl, maxAge 0): /certifications PASS, /llms.txt PASS, /forging-manufacturer-india PASS; /heat-treatment-metallurgy had a silent find-text mismatch (`w6ops-claims` nwsbm), fixed in 453cbc0.
+- Homepage schema: 7 `hasCredential` entries stored; rendering pending next publish (P30).
+- release.yml report: adopt as-is, hardening as follow-ups.
+- Typo/CTA: static repeater limit confirmed; logged as P29 (embed-layer DOM rule or Editor fix).
+- RDSO reword: part-level to company-level on the /forging-manufacturer-india embed.
+- Commits: 453cbc0 (find-text fix); session-close commit (RDSO + docs).
